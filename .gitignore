@@ -1,0 +1,22 @@
+# תוצרי בנייה (Build outputs)
+[Bb]in/
+[Obj]/
+[Log]/
+
+# קבצי הגדרות של Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# קבצי עזר של NuGet
+packages/
+*.nuget.props
+*.nuget.targets
+
+# קבצי מערכת וזמניים
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
